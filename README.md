@@ -2,8 +2,6 @@
 
 Compute Gaussian naive Bayes log scores for labeled classes.
 
-Category: AI. 
-
 ## Run
 
 `python -m unittest discover -s tests -v`
