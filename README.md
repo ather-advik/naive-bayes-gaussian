@@ -2,7 +2,7 @@
 
 Compute Gaussian naive Bayes log scores for labeled classes.
 
-Category: AI. Experimental educational software; AI assistance was used.
+Category: AI. 
 
 ## Run
 
